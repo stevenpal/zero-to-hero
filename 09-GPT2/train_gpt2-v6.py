@@ -223,7 +223,7 @@ if torch.cuda.is_available():
     device = "cuda"
 elif hasattr(torch.backends, 'mps') and torch.backends.mps.is_available():
    device = "mps"
-# device = "cpu" # OVERRIDE to use CPU (as mps is really slow on my old x86 Mac)
+# device = "cpu" # OVERRIDE to use CPU
 print(f"using device: {device}")
 
 # for reproducibility
@@ -241,7 +241,7 @@ torch.set_float32_matmul_precision('high')
 # get logits
 model = GPT(GPTConfig())
 model.to(device)
-# model = torch.compile(model)
+# model = torch.compile(model) # DOES NOT WORK ON LAPTOP
 
 # logits, loss = model(x.to(device), y.to(device))
 # print(logits.shape)
