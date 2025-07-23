@@ -1,2 +1,8 @@
 # virtual environments
 .venv/
+
+.DS_Store
+
+# checkpoints
+.ipynb_checkpoints/
+
