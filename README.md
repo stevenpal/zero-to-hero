@@ -1,12 +1,29 @@
-# Coursework for Neural Networks: Zero to Hero
+# Building Neural Networks and GPT from Scratch
 
-This repo contains my notes and lab work for Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) lecture series on YouTube.
+A hands-on exploration of the foundations of modern deep learning and large language models, based on Andrej Karpathy's [Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero) lecture series.
+
+This repository documents my implementations, experiments, technical notes, and exercise solutions as I progressed from fundamental neural network operations to transformer-based language models.
+
+## What I built
+
+- **Automatic differentiation engine (Micrograd)** — Gradient computation and backpropagation from first principles.
+- **Character-level language models (Makemore)** — Bigram models, multilayer perceptrons, and hierarchical neural networks.
+- **Neural network training and diagnostics** — Experiments with activations, gradients, batch normalization, and hyperparameter tuning.
+- **GPT-style transformer** — Autoregressive language modeling with self-attention.
+- **Tokenizer** — Byte pair encoding and text tokenization.
+- **GPT-2 implementation** — Further exploration of transformer-based language modeling.
+
+## Technologies
+
+Python · PyTorch · Jupyter Notebooks · NumPy
+
+## Lecture Notes & Labs
+
+Each section contains detailed lecture notes and completed programming exercises, documenting both the implementation and the reasoning behind the underlying concepts.
+
+Within each folder, there's a Jupyter Notebook with my notes from the lectures (e.g. "01-Lecture-Building-micrograd.ipynb") and a separate Jupyter Notebook with my lab/exercise solutions (e.g. "01-Exercises-micrograd.ipynb").
 
 I learned a ton from going through the course and especially appreciated his pedagogical approach where everything is explained and nothing is left as an abstraction for you to just accept at face value.  I learned  more from this approach compared to lectures where you just click "run" on already (or mostly) completed Jupyter Notebooks that heavily leverage frameworks.
-
-## Lectures & Labs
-
-I've broken up my notes and lab work into folders based on each of the lectures.  Within each folder, there's a Jupyter Notebook with my notes from the lectures (e.g. "01-Lecture-Building-micrograd.ipynb") and a separate Jupyter Notebook with my lab/exercise solutions (e.g. "01-Exercises-micrograd.ipynb").  I'm sharing these in case other folks that are trying to work through the course find it useful.  Having it available on Github also lets me easily refer back to the notes I took =)
 
 | **Lecture** | **Key Concepts** |
 | --- | --- |
